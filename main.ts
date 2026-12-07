@@ -2,7 +2,7 @@ import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "Call it 'agentic AI' all you want—it's still just a chatbot with a to-do list and worse follow-through.";
+  "The most autonomous thing an agentic AI does is escalate to a human.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
