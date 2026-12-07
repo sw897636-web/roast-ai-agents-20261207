@@ -2,7 +2,7 @@ import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "Our AI agent works 24/7; it just needs a human to watch it work 24/7.";
+  "Call it 'agentic AI' all you want—it's still just a chatbot with a to-do list and worse follow-through.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
